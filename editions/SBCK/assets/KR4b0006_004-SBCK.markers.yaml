@@ -38,6 +38,7 @@ markers:
   - {type: indent, offset: 25, content: 　　, id: KR4b0006_SBCK_004-bkkind9}
   - {type: indent, offset: 28, content: 　, id: KR4b0006_SBCK_004-bkkind10}
   - {type: punctuation, offset: 30, content: (, id: KR4b0006_SBCK_004-bkkpn1}
+  - {type: voice, offset: 30, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 32, content: ), id: KR4b0006_SBCK_004-bkkpn2}
   - {type: 'kr:newline', offset: 32, content: '
 
@@ -45,6 +46,7 @@ markers:
   - {type: line-break, offset: 32, content: '', id: KR4b0006_SBCK_004-1a07}
   - {type: indent, offset: 32, content: 　　, id: KR4b0006_SBCK_004-bkkind11}
   - {type: punctuation, offset: 34, content: (, id: KR4b0006_SBCK_004-bkkpn3}
+  - {type: voice, offset: 34, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 36, content: ), id: KR4b0006_SBCK_004-bkkpn4}
   - {type: 'kr:newline', offset: 36, content: '
 
@@ -381,6 +383,7 @@ markers:
   - {type: line-break, offset: 1206, content: '', id: KR4b0006_SBCK_004-5a01}
   - {type: indent, offset: 1206, content: 　　　, id: KR4b0006_SBCK_004-bkkind17}
   - {type: punctuation, offset: 1208, content: (, id: KR4b0006_SBCK_004-bkkpn5}
+  - {type: voice, offset: 1208, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1210, content: ), id: KR4b0006_SBCK_004-bkkpn6}
   - {type: 'kr:newline', offset: 1210, content: '
 
@@ -416,6 +419,7 @@ markers:
   - {type: line-break, offset: 1332, content: '', id: KR4b0006_SBCK_004-5a09}
   - {type: indent, offset: 1332, content: 　　　, id: KR4b0006_SBCK_004-bkkind18}
   - {type: punctuation, offset: 1334, content: (, id: KR4b0006_SBCK_004-bkkpn7}
+  - {type: voice, offset: 1334, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1336, content: ), id: KR4b0006_SBCK_004-bkkpn8}
   - {type: 'kr:newline', offset: 1336, content: '
 
@@ -470,4 +474,4 @@ markers:
 
       ', id: KR4b0006_SBCK_004-bkkkrnewl109}
   back: []
-hash: sha256:22236da253debc8a5b70899292887acb35383da92e0b32695c8c69732907b50f
+hash: sha256:0fdd0c378687c5d3bb398c301eca670ca016a839a288edf3b5c46228dab5a196
